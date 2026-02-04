@@ -1,4 +1,4 @@
-# Employee Management System Using Python - Sagar Developer
+
 
 from os import system
 import re
@@ -7,7 +7,7 @@ import mysql.connector
 
 # making Connection
 con = mysql.connector.connect(
-    host="localhost", user="root", password="", database="employee")
+    host="localhost", user="root", password="root", database="employee")
 
 # make a regular expression
 # for validating an Email
@@ -268,9 +268,9 @@ def Search_Employ():
 # Menu function to display menu
 def menu():
     system("cls")
-    print("{:>60}".format("************************************"))
+    
     print("{:>60}".format("-->> Employee Management System <<--"))
-    print("{:>60}".format("************************************"))
+    
     print("1. Add Employee")
     print("2. Display Employee Record")
     print("3. Update Employee Record")

@@ -1,0 +1,119 @@
+body {
+  background: linear-gradient(120deg, #87ceeb 0%, #4169e1 100%);
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+}
+
+.app-container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(60, 60, 60, 0.18);
+  padding: 36px 32px 32px 32px;
+}
+
+h2 {
+  text-align: center;
+  color: #1e90ff;
+  margin-bottom: 32px;
+  letter-spacing: 2px;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+form input {
+  padding: 10px 14px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #f9f9f9;
+  transition: border 0.2s;
+}
+
+form input:focus {
+  border: 1.5px solid #1e90ff;
+  outline: none;
+}
+
+form button {
+  background: linear-gradient(90deg, #1e90ff 0%, #4169e1 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(30, 144, 255, 0.12);
+}
+
+form button:hover {
+  background: linear-gradient(90deg, #4169e1 0%, #1e90ff 100%);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fafafa;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(60, 60, 60, 0.08);
+}
+
+thead {
+  background: linear-gradient(90deg, #1e90ff 0%, #4169e1 100%);
+  color: #fff;
+}
+
+thead th {
+  padding: 14px 8px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+tbody td {
+  padding: 12px 8px;
+  text-align: center;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.actions button {
+  margin: 0 4px;
+  padding: 7px 16px;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.actions .edit {
+  background: #ffd166;
+  color: #7c4700;
+}
+
+.actions .edit:hover {
+  background: #ffe29a;
+}
+
+.actions .delete {
+  background: #1e90ff;
+  color: #fff;
+}
+
+.actions .delete:hover {
+  background: #87ceeb;
+  color: #000080;
+}
